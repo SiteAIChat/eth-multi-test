@@ -1,0 +1,32 @@
+---
+interface Props {
+  items?: string[];
+}
+
+const { items = [] } = Astro.props;
+---
+
+<section id="support" class="py-24 lg:py-32 bg-gradient-to-br from-gray-900 to-gray-800 relative overflow-hidden">
+  <div class="absolute top-0 right-0 w-[600px] h-[600px] bg-gradient-to-bl from-primary/10 to-secondary/5 rounded-full blur-3xl"></div>
+  <div class="absolute bottom-0 left-0 w-[400px] h-[400px] bg-gradient-to-tr from-secondary/10 to-transparent rounded-full blur-3xl"></div>
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <div class="max-w-3xl mx-auto space-y-8">
+      <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white leading-tight">
+        Do What You Do Best
+        <span class="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
+          We'll Handle The Rest
+        </span>
+      </h2>
+      <p class="text-lg sm:text-xl text-gray-300 leading-relaxed">
+        On demand helpdesk support is important for small business owners to invest in because it provides them with access to professional technical support when they need it. This can help them quickly resolve technical issues and keep their business running smoothly. Additionally, having a helpdesk support service can help small business owners save time and money by providing them with access to expert advice and assistance, rather than needing to hire a full-time IT staff.
+      </p>
+      <a
+        href="#contact"
+        class="inline-flex items-center justify-center px-10 py-4 rounded-full bg-gradient-to-r from-primary to-secondary text-white font-semibold text-lg hover:shadow-xl hover:shadow-primary/25 transition-all duration-300 hover:-translate-y-1"
+      >
+        Get Support Now
+      </a>
+    </div>
+  </div>
+</section>

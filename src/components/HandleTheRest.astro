@@ -1,0 +1,46 @@
+---
+interface Props {
+  items?: string[];
+}
+
+const { items = [] } = Astro.props;
+---
+
+<section class="py-24 lg:py-32 bg-gradient-to-br from-gray-50 to-white relative overflow-hidden">
+  <div class="absolute bottom-0 left-0 w-[400px] h-[400px] bg-gradient-to-tr from-secondary/5 to-transparent rounded-full blur-3xl -z-10"></div>
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid lg:grid-cols-2 gap-16 items-center">
+      <div class="relative">
+        <img
+          src="https://essentialtechhelp.com/wp-content/uploads/2023/01/002-video-conference.png"
+          alt="Video conference support"
+          class="w-full max-w-sm mx-auto drop-shadow-xl"
+          loading="lazy"
+        />
+        <div class="absolute -bottom-4 -left-4 w-24 h-24 bg-gradient-to-br from-primary/20 to-secondary/20 rounded-3xl -z-10 rotate-6"></div>
+      </div>
+
+      <div class="space-y-6">
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight">
+          Do What You Do Best
+          <span class="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
+            We'll Handle The Rest
+          </span>
+        </h2>
+        <p class="text-lg text-gray-600 leading-relaxed">
+          You don't need to waste your time banging your head against a wall trying to figure out how to get your technology to work together. We supply the tools and support you need at a low monthly price.
+        </p>
+        <a
+          href="#contact"
+          class="inline-flex items-center px-8 py-4 rounded-full bg-gradient-to-r from-primary to-secondary text-white font-semibold hover:shadow-xl hover:shadow-primary/25 transition-all duration-300 hover:-translate-y-1"
+        >
+          Learn More
+          <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>

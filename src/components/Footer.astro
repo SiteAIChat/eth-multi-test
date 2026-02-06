@@ -1,0 +1,62 @@
+---
+interface Props {
+  items?: { label: string; href: string }[];
+}
+
+const { items = [] } = Astro.props;
+
+const footerLinks = items.length > 0 ? items : [
+  { label: "Services", href: "#services" },
+  { label: "Backup", href: "#backup" },
+  { label: "Security", href: "#security" },
+  { label: "Support", href: "#support" },
+  { label: "Blog", href: "#blog" },
+];
+---
+
+<footer class="bg-gray-900 text-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+    <div class="grid md:grid-cols-3 gap-12">
+      <div class="space-y-4">
+        <img
+          src="https://essentialtechhelp.com/wp-content/uploads/2023/01/Essential-Tech-Help-Logo-500-%C3%97-150-px.png"
+          alt="Essential Tech Help"
+          class="h-10 w-auto brightness-0 invert"
+        />
+        <p class="text-gray-400 text-sm leading-relaxed max-w-xs">
+          Focus on Building Your Business and let us deal with the necessary but often time consuming tech related hassles.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="font-semibold text-sm uppercase tracking-wider text-gray-400 mb-4">Quick Links</h4>
+        <nav class="space-y-3" aria-label="Footer navigation">
+          {footerLinks.map((link) => (
+            <a
+              href={link.href}
+              class="block text-gray-300 hover:text-white transition-colors duration-200 text-sm"
+            >
+              {link.label}
+            </a>
+          ))}
+        </nav>
+      </div>
+
+      <div>
+        <h4 class="font-semibold text-sm uppercase tracking-wider text-gray-400 mb-4">Get In Touch</h4>
+        <a
+          href="#contact"
+          class="inline-flex items-center px-6 py-3 rounded-full bg-gradient-to-r from-primary to-secondary text-white text-sm font-semibold hover:shadow-lg hover:shadow-primary/25 transition-all duration-300"
+        >
+          Book A Call
+        </a>
+      </div>
+    </div>
+
+    <div class="mt-12 pt-8 border-t border-gray-800 text-center">
+      <p class="text-gray-500 text-sm">
+        &copy; {new Date().getFullYear()} Essential Tech Help. All rights reserved.
+      </p>
+    </div>
+  </div>
+</footer>

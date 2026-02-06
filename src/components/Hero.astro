@@ -1,0 +1,67 @@
+---
+interface Props {
+  items?: string[];
+}
+
+const { items = [] } = Astro.props;
+---
+
+<section class="relative min-h-screen flex items-center overflow-hidden pt-20">
+  <!-- Background decoration -->
+  <div class="absolute inset-0 -z-10">
+    <div class="absolute top-20 right-0 w-[600px] h-[600px] bg-gradient-to-bl from-primary/10 to-secondary/5 rounded-full blur-3xl"></div>
+    <div class="absolute bottom-0 left-0 w-[400px] h-[400px] bg-gradient-to-tr from-secondary/10 to-primary/5 rounded-full blur-3xl"></div>
+    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-gradient-radial from-primary/5 to-transparent rounded-full"></div>
+  </div>
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-32">
+    <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+      <div class="space-y-8">
+        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-medium">
+          <span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+          Tech Support for Small Business
+        </div>
+
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight tracking-tight">
+          Don't let complex technical hurdles keep you from
+          <span class="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
+            success
+          </span>
+        </h1>
+
+        <p class="text-lg sm:text-xl text-gray-600 leading-relaxed max-w-lg">
+          Focus on Building Your Business and let us deal with the necessary but often time consuming tech related hassles that come with doing business in today's fast paced world.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a
+            href="#contact"
+            class="inline-flex items-center justify-center px-8 py-4 rounded-full bg-gradient-to-r from-primary to-secondary text-white font-semibold text-lg hover:shadow-xl hover:shadow-primary/25 transition-all duration-300 hover:-translate-y-1"
+          >
+            GET STARTED
+          </a>
+          <a
+            href="#contact"
+            class="inline-flex items-center justify-center px-8 py-4 rounded-full border-2 border-gray-200 text-text font-semibold text-lg hover:border-primary hover:text-primary transition-all duration-300"
+          >
+            Book A Call
+          </a>
+        </div>
+      </div>
+
+      <div class="relative lg:justify-self-end">
+        <div class="relative z-10">
+          <img
+            src="https://essentialtechhelp.com/wp-content/uploads/2023/01/computer.png"
+            alt="Tech support illustration"
+            class="w-full max-w-md mx-auto drop-shadow-2xl"
+            loading="eager"
+          />
+        </div>
+        <!-- Floating accent cards -->
+        <div class="absolute -top-4 -left-4 w-20 h-20 bg-gradient-to-br from-primary to-secondary rounded-2xl opacity-20 rotate-12"></div>
+        <div class="absolute -bottom-6 -right-6 w-32 h-32 bg-gradient-to-br from-secondary to-primary rounded-3xl opacity-10 -rotate-12"></div>
+      </div>
+    </div>
+  </div>
+</section>

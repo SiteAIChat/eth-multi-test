@@ -1,0 +1,47 @@
+---
+interface Props {
+  items?: string[];
+}
+
+const { items = [] } = Astro.props;
+---
+
+<section id="contact" class="py-24 lg:py-32 relative overflow-hidden">
+  <div class="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-secondary/5 -z-10"></div>
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid lg:grid-cols-2 gap-16 items-center">
+      <div class="space-y-8">
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight">
+          Free Interactive
+          <span class="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
+            Tech Checklist
+          </span>
+        </h2>
+        <p class="text-lg text-gray-600 leading-relaxed">
+          Click The Button Below To Receive The Invite Via Messenger
+        </p>
+        <a
+          href="#"
+          class="inline-flex items-center justify-center px-10 py-4 rounded-full bg-gradient-to-r from-primary to-secondary text-white font-semibold text-lg hover:shadow-xl hover:shadow-primary/25 transition-all duration-300 hover:-translate-y-1"
+        >
+          Get Your Free Checklist
+          <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+          </svg>
+        </a>
+      </div>
+
+      <div class="relative">
+        <img
+          src="https://essentialtechhelp.com/wp-content/uploads/2023/01/product-opt-in@2x.png"
+          alt="Free tech checklist preview"
+          class="w-full max-w-md mx-auto rounded-3xl shadow-2xl shadow-primary/10"
+          loading="lazy"
+        />
+        <div class="absolute -top-4 -left-4 w-24 h-24 bg-gradient-to-br from-primary to-secondary rounded-3xl opacity-10 rotate-12 -z-10"></div>
+        <div class="absolute -bottom-6 -right-6 w-32 h-32 bg-gradient-to-br from-secondary to-primary rounded-3xl opacity-10 -rotate-6 -z-10"></div>
+      </div>
+    </div>
+  </div>
+</section>
