@@ -1,0 +1,42 @@
+---
+const { items = [] } = Astro.props;
+---
+
+<section class="py-24 bg-gray-900 text-white">
+  <div class="container mx-auto px-6">
+    <div class="text-center mb-16">
+      <h2 class="text-3xl md:text-5xl font-bold mb-4">Our Recent Work</h2>
+      <p class="text-gray-400 max-w-2xl mx-auto">See how we've helped other businesses succeed online.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+      <!-- Project 1 -->
+      <a href="https://challengelaunchtoolkit.com" target="_blank" rel="noopener noreferrer" class="group relative overflow-hidden rounded-2xl bg-gray-800 border border-gray-700 hover:border-primary transition-all duration-300">
+        <div class="absolute inset-0 bg-gradient-to-t from-gray-900 via-transparent to-transparent opacity-90 z-10"></div>
+         <img 
+            src="https://essentialtechhelp.com/wp-content/uploads/2023/01/002-video-conference.png" 
+            alt="Challenge Launch Toolkit" 
+            class="w-full h-64 object-cover opacity-50 group-hover:scale-105 transition-transform duration-500"
+          />
+        <div class="relative z-20 p-8 flex flex-col h-full justify-end">
+          <h3 class="text-2xl font-bold mb-2 group-hover:text-primary transition-colors">ChallengeLaunchToolkit.com</h3>
+          <p class="text-gray-400 group-hover:text-gray-300 transition-colors">Check out our work</p>
+        </div>
+      </a>
+
+      <!-- Project 2 -->
+      <a href="https://digitalwayfinders.com" target="_blank" rel="noopener noreferrer" class="group relative overflow-hidden rounded-2xl bg-gray-800 border border-gray-700 hover:border-secondary transition-all duration-300">
+        <div class="absolute inset-0 bg-gradient-to-t from-gray-900 via-transparent to-transparent opacity-90 z-10"></div>
+         <img 
+            src="https://essentialtechhelp.com/wp-content/uploads/2023/01/1.png" 
+            alt="Digital Wayfinders" 
+            class="w-full h-64 object-cover opacity-50 group-hover:scale-105 transition-transform duration-500"
+          />
+        <div class="relative z-20 p-8 flex flex-col h-full justify-end">
+          <h3 class="text-2xl font-bold mb-2 group-hover:text-secondary transition-colors">DigitalWayfinders.com</h3>
+          <p class="text-gray-400 group-hover:text-gray-300 transition-colors">Check out our work</p>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>

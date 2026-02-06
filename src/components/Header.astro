@@ -1,0 +1,45 @@
+---
+const { items = [
+  { text: "Home", href: "#" },
+  { text: "Services", href: "#services" },
+  { text: "About", href: "#about" },
+  { text: "Blog", href: "#blog" },
+  { text: "Contact", href: "#contact" },
+] } = Astro.props;
+---
+
+<header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md shadow-sm border-b border-gray-100">
+  <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+    <a href="/" class="flex-shrink-0">
+      <img 
+        src="https://essentialtechhelp.com/wp-content/uploads/2023/01/Essential-Tech-Help-Logo-500-%C3%97-150-px.png" 
+        alt="Essential Tech Help" 
+        class="h-10 md:h-12 w-auto"
+      />
+    </a>
+    
+    <nav class="hidden md:flex space-x-8">
+      {items.map(item => (
+        <a 
+          href={item.href} 
+          class="text-gray-600 hover:text-primary font-medium transition-colors duration-200"
+        >
+          {item.text}
+        </a>
+      ))}
+    </nav>
+
+    <div class="hidden md:block">
+      <a href="#contact" class="px-6 py-2.5 bg-primary text-white font-medium rounded-full hover:bg-blue-600 transition-colors shadow-lg shadow-blue-500/30">
+        Book A Call
+      </a>
+    </div>
+
+    <!-- Mobile menu button placeholder -->
+    <button class="md:hidden text-gray-600 focus:outline-none">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+    </button>
+  </div>
+</header>

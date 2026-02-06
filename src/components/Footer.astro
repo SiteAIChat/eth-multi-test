@@ -1,0 +1,54 @@
+---
+const currentYear = new Date().getFullYear();
+const { items = [] } = Astro.props;
+---
+
+<footer class="bg-gray-900 text-white py-12 border-t border-gray-800">
+  <div class="container mx-auto px-6">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+      <div class="col-span-1 md:col-span-1">
+        <img 
+          src="https://essentialtechhelp.com/wp-content/uploads/2023/01/Essential-Tech-Help-Logo-500-%C3%97-150-px.png" 
+          alt="Essential Tech Help" 
+          class="h-10 w-auto brightness-0 invert opacity-80 mb-4"
+        />
+        <p class="text-gray-400 text-sm leading-relaxed">
+          Helping small businesses navigate the complex world of technology with ease and efficiency.
+        </p>
+      </div>
+      
+      <div>
+        <h3 class="text-lg font-semibold mb-4 text-primary">Services</h3>
+        <ul class="space-y-2 text-gray-400">
+          <li><a href="#" class="hover:text-white transition-colors">Tech Support</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">Cyber Security</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">Offsite Backup</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">Consulting</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-lg font-semibold mb-4 text-primary">Company</h3>
+        <ul class="space-y-2 text-gray-400">
+          <li><a href="#about" class="hover:text-white transition-colors">About Us</a></li>
+          <li><a href="#blog" class="hover:text-white transition-colors">Blog</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">Careers</a></li>
+          <li><a href="#contact" class="hover:text-white transition-colors">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-lg font-semibold mb-4 text-primary">Contact</h3>
+        <ul class="space-y-2 text-gray-400">
+          <li>Email: info@essentialtechhelp.com</li>
+          <li>Phone: (555) 123-4567</li>
+          <li>Location: Tech Valley, USA</li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-500 text-sm">
+      <p>&copy; {currentYear} Essential Tech Help. All rights reserved.</p>
+    </div>
+  </div>
+</footer>

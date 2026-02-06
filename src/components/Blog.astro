@@ -1,0 +1,55 @@
+---
+const { items = [] } = Astro.props;
+
+const posts = [
+  {
+    title: "Why Cyber Security is Non-Negotiable",
+    excerpt: "Discover the critical reasons why every small business needs robust protection.",
+    date: "Feb 12, 2023",
+    category: "Security"
+  },
+  {
+    title: "Top 5 Cloud Storage Solutions",
+    excerpt: "We compare the best offsite backup providers for your peace of mind.",
+    date: "Jan 28, 2023",
+    category: "Tech Tips"
+  },
+  {
+    title: "Optimizing Your Remote Workflow",
+    excerpt: "Tools and strategies to keep your distributed team productive and happy.",
+    date: "Jan 15, 2023",
+    category: "Productivity"
+  }
+];
+---
+
+<section id="blog" class="py-24 bg-gray-50">
+  <div class="container mx-auto px-6">
+    <div class="text-center mb-16">
+      <h2 class="text-3xl md:text-5xl font-bold text-gray-900 mb-4">Latest Blog Posts</h2>
+      <p class="text-gray-600 max-w-2xl mx-auto">Stay updated with the latest tech trends and tips for your business.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      {posts.map(post => (
+        <article class="bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100 flex flex-col">
+          <div class="mb-4">
+            <span class="bg-blue-50 text-blue-600 text-xs font-bold uppercase tracking-wide px-3 py-1 rounded-full">
+              {post.category}
+            </span>
+          </div>
+          <h3 class="text-xl font-bold text-gray-900 mb-3 hover:text-primary transition-colors">
+            <a href="#">{post.title}</a>
+          </h3>
+          <p class="text-gray-600 mb-6 flex-grow">{post.excerpt}</p>
+          <div class="flex items-center text-sm text-gray-400 border-t border-gray-100 pt-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+            </svg>
+            {post.date}
+          </div>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

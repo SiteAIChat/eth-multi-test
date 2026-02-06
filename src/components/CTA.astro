@@ -1,0 +1,43 @@
+---
+const { items = [] } = Astro.props;
+---
+
+<section class="py-24 bg-gradient-to-r from-blue-600 to-indigo-700 relative overflow-hidden text-white">
+  <div class="absolute inset-0 bg-[url('https://essentialtechhelp.com/wp-content/uploads/2023/01/Essential-Tech-Help-Logo-500-%C3%97-150-px.png')] opacity-5 bg-center bg-no-repeat bg-contain filter invert"></div>
+  
+  <div class="container mx-auto px-6 relative z-10">
+    <div class="flex flex-col md:flex-row items-center gap-12">
+      <div class="md:w-1/2">
+        <h2 class="text-3xl md:text-4xl font-bold mb-6">Free Interactive Tech Checklist</h2>
+        <p class="text-blue-100 text-lg mb-8 leading-relaxed">
+          Unsure if your business tech is up to speed? Download our comprehensive checklist to identify gaps in your security, backup, and efficiency strategies.
+        </p>
+        <form class="flex flex-col sm:flex-row gap-4">
+          <input 
+            type="email" 
+            placeholder="Enter your email address" 
+            class="px-6 py-4 rounded-lg text-gray-900 focus:outline-none focus:ring-2 focus:ring-blue-400 flex-grow"
+            required
+          />
+          <button 
+            type="submit" 
+            class="px-8 py-4 bg-white text-blue-600 font-bold rounded-lg hover:bg-gray-100 transition-colors shadow-lg"
+          >
+            Get the Checklist
+          </button>
+        </form>
+        <p class="mt-4 text-sm text-blue-200">
+          Join 1,000+ business owners optimizing their tech today.
+        </p>
+      </div>
+      
+      <div class="md:w-1/2 flex justify-center">
+        <img 
+          src="https://essentialtechhelp.com/wp-content/uploads/2023/01/product-opt-in@2x.png" 
+          alt="Free Interactive Tech Checklist" 
+          class="w-full max-w-sm drop-shadow-2xl hover:scale-105 transition-transform duration-300"
+        />
+      </div>
+    </div>
+  </div>
+</section>

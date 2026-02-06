@@ -1,0 +1,36 @@
+---
+const { items = [] } = Astro.props;
+---
+
+<section id="about" class="py-24 bg-gray-50 relative">
+  <div class="container mx-auto px-6 relative z-10">
+    <div class="flex flex-col-reverse md:flex-row items-center gap-16">
+      <div class="md:w-1/2 flex justify-center">
+        <img 
+          src="https://essentialtechhelp.com/wp-content/uploads/2023/01/003-web-programming.png" 
+          alt="Web Programming" 
+          class="w-full max-w-md h-auto hover:rotate-1 transition-transform duration-300 drop-shadow-xl"
+        />
+      </div>
+      <div class="md:w-1/2">
+        <h2 class="text-3xl md:text-5xl font-bold text-gray-900 mb-8 leading-tight">
+          Do What You Do Best <br/>
+          <span class="text-secondary">We'll Handle The Rest</span>
+        </h2>
+        <div class="prose prose-lg text-gray-600">
+          <p>
+            You don&#8217;t need to waste your time banging your head against a wall trying to figure out how to get your technology to work together. We supply the tools and support you need at a low monthly price.
+          </p>
+        </div>
+        <div class="mt-10">
+           <a href="#contact" class="inline-flex items-center text-primary font-bold hover:text-blue-700 transition-colors">
+             Learn more about our process
+             <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-2" viewBox="0 0 20 20" fill="currentColor">
+               <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd" />
+             </svg>
+           </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
