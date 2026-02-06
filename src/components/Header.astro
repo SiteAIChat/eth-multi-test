@@ -1,0 +1,28 @@
+---
+const { items = [] } = Astro.props;
+---
+
+<header class="sticky top-0 z-40 border-b border-blue-100/80 bg-white/90 backdrop-blur">
+  <div class="mx-auto flex w-full max-w-6xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
+    <a href="#top" class="inline-flex items-center" aria-label="Essential Tech Help home">
+      <img
+        src="https://essentialtechhelp.com/wp-content/uploads/2023/01/Essential-Tech-Help-Logo-500-%C3%97-150-px.png"
+        alt=""
+        class="h-10 w-auto md:h-12"
+        loading="eager"
+        decoding="async"
+      />
+    </a>
+    <nav aria-label="Primary" class="hidden items-center gap-6 text-sm font-semibold text-bodytext/80 md:flex">
+      <a class="transition hover:text-primary" href="#help">How Does Essential Tech Help?</a>
+      <a class="transition hover:text-primary" href="#security">Cyber Security? We've Got Your Back</a>
+      <a class="transition hover:text-primary" href="#checklist">Free Interactive Tech Checklist</a>
+    </nav>
+    <a
+      href="#checklist"
+      class="rounded-full bg-gradient-to-r from-primary to-secondary px-4 py-2 text-xs font-bold uppercase tracking-wide text-white transition hover:scale-105 hover:shadow-lg"
+    >
+      GET STARTED
+    </a>
+  </div>
+</header>

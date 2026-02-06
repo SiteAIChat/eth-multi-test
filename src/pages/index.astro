@@ -1,0 +1,24 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Hero from '../components/Hero.astro';
+import HelpOverview from '../components/HelpOverview.astro';
+import ServiceSections from '../components/ServiceSections.astro';
+import PortfolioSection from '../components/PortfolioSection.astro';
+import SecuritySupport from '../components/SecuritySupport.astro';
+import BlogChecklist from '../components/BlogChecklist.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<BaseLayout items={['Essential Tech Help']}>
+  <Header />
+  <main>
+    <Hero />
+    <HelpOverview />
+    <ServiceSections />
+    <PortfolioSection />
+    <SecuritySupport />
+    <BlogChecklist />
+  </main>
+  <Footer />
+</BaseLayout>

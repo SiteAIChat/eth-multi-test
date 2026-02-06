@@ -1,0 +1,39 @@
+---
+const { items = [] } = Astro.props;
+---
+
+<section id="checklist" class="mx-auto w-full max-w-6xl px-4 py-6 sm:px-6 lg:px-8">
+  <div class="grid gap-8 lg:grid-cols-2">
+    <article class="rounded-3xl border border-blue-100 bg-white p-6 shadow-lg shadow-blue-100/40 transition hover:-translate-y-1">
+      <h2 class="font-[Space_Grotesk] text-2xl font-bold text-bodytext">Latest Blog Posts</h2>
+      <div class="mt-6 rounded-2xl bg-blue-50 p-4">
+        <img
+          src="https://essentialtechhelp.com/wp-content/uploads/2023/01/1.png"
+          alt=""
+          class="h-56 w-full object-contain"
+          loading="lazy"
+          decoding="async"
+        />
+      </div>
+    </article>
+    <article class="rounded-3xl border border-violet-100 bg-white p-6 shadow-lg shadow-violet-100/40 transition hover:-translate-y-1">
+      <h2 class="font-[Space_Grotesk] text-2xl font-bold text-bodytext">Free Interactive Tech Checklist</h2>
+      <p class="mt-4 text-base leading-7 text-bodytext/80">Click The Button Below To Receive The Invite Via Messenger</p>
+      <div class="mt-6 rounded-2xl bg-violet-50 p-4">
+        <img
+          src="https://essentialtechhelp.com/wp-content/uploads/2023/01/product-opt-in@2x.png"
+          alt=""
+          class="h-56 w-full object-contain"
+          loading="lazy"
+          decoding="async"
+        />
+      </div>
+      <a
+        href="#top"
+        class="mt-6 inline-flex rounded-full bg-gradient-to-r from-primary to-secondary px-5 py-3 text-sm font-bold uppercase tracking-wide text-white transition hover:scale-105 hover:shadow-lg"
+      >
+        Click The Button Below To Receive The Invite Via Messenger
+      </a>
+    </article>
+  </div>
+</section>
